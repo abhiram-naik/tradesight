@@ -1,0 +1,19 @@
+# Yahoo Finance data: personal/educational use only, never redistributed.
+data/raw/
+data/staging/
+data/processed/
+# Workbook and Power BI files embed the daily prices -> kept local (see README).
+excel/*.xlsx
+powerbi/*.pbix
+powerbi/pbip/
+*.tgz
+# Constituents file is CC BY-SA 4.0 and IS committed
+!data/external/sp500_constituents.csv
+
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+~$*
