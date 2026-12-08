@@ -1,0 +1,23 @@
+portfolio,trade_date,symbol,shares,close,market_value,weight,price_is_stale,sector
+buy_and_hold,2025-12-31,AAPL,172,271.8599854,46759.91749,0.1106908115,False,Information Technology
+buy_and_hold,2025-12-31,MSFT,82,483.6199951,39656.8396,0.09387629389,False,Information Technology
+buy_and_hold,2025-12-31,GOOGL,119,313,37247,0.08817168372,False,Communication Services
+buy_and_hold,2025-12-31,DIS,44,113.7699966,5005.87985,0.01184999745,False,Communication Services
+buy_and_hold,2025-12-31,AMZN,142,230.8200073,32776.44104,0.07758890629,False,Consumer Discretionary
+buy_and_hold,2025-12-31,HD,34,344.1000061,11699.40021,0.02769500402,False,Consumer Discretionary
+buy_and_hold,2025-12-31,PG,57,143.3099976,8168.669863,0.01933700367,False,Consumer Staples
+buy_and_hold,2025-12-31,KO,107,69.91000366,7480.370392,0.01770765034,False,Consumer Staples
+buy_and_hold,2025-12-31,JNJ,45,206.9499969,9312.749861,0.02204528782,False,Health Care
+buy_and_hold,2025-12-31,UNH,39,330.1099854,12874.28943,0.03047622025,False,Health Care
+buy_and_hold,2025-12-31,JPM,71,322.2200012,22877.62009,0.05415626178,False,Financials
+buy_and_hold,2025-12-31,BAC,276,55,15180,0.03593433455,False,Financials
+buy_and_hold,2025-12-31,CAT,66,572.8699951,37809.41968,0.08950305242,False,Industrials
+buy_and_hold,2025-12-31,HON,47,204.6040955,9616.392488,0.02276407542,False,Industrials
+buy_and_hold,2025-12-31,XOM,58,120.3399963,6979.719785,0.01652250236,False,Energy
+buy_and_hold,2025-12-31,CVX,51,152.4100037,7772.910189,0.01840015515,False,Energy
+buy_and_hold,2025-12-31,NEE,175,80.27999878,14048.99979,0.03325701307,False,Utilities
+buy_and_hold,2025-12-31,DUK,63,117.2099991,7384.229943,0.01748006516,False,Utilities
+buy_and_hold,2025-12-31,PLD,108,127.6600037,13787.2804,0.03263746682,False,Real Estate
+buy_and_hold,2025-12-31,AMT,47,175.5700073,8251.790343,0.01953376777,False,Real Estate
+buy_and_hold,2025-12-31,APD,38,247.0200043,9386.760163,0.02222048617,False,Materials
+buy_and_hold,2025-12-31,SHW,53,324.0299988,17173.58994,0.04065359197,False,Materials

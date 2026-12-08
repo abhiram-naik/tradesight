@@ -1,0 +1,45 @@
+portfolio,sector,symbol,pnl,pnl_share_of_total
+buy_and_hold,Communication Services,DIS,874.7197008,0.00271283734
+buy_and_hold,Communication Services,GOOGL,32898.50199,0.1020307243
+buy_and_hold,Consumer Discretionary,AMZN,28253.81194,0.08762577996
+buy_and_hold,Consumer Discretionary,HD,9372.779959,0.02906854325
+buy_and_hold,Consumer Staples,KO,4756.150228,0.01475062459
+buy_and_hold,Consumer Staples,PG,5594.777706,0.01735152627
+buy_and_hold,Energy,CVX,5964.960267,0.0184996027
+buy_and_hold,Energy,XOM,4501.959839,0.01396228385
+buy_and_hold,Financials,BAC,12632.51991,0.0391782324
+buy_and_hold,Financials,JPM,20825.72016,0.06458845186
+buy_and_hold,Health Care,JNJ,6641.999708,0.02059935863
+buy_and_hold,Health Care,UNH,10433.27947,0.03235755418
+buy_and_hold,Industrials,CAT,36128.39982,0.1120478617
+buy_and_hold,Industrials,HON,6738.910249,0.02089991495
+buy_and_hold,Information Technology,AAPL,43638.54755,0.1353396764
+buy_and_hold,Information Technology,MSFT,37038.57966,0.1148706744
+buy_and_hold,Materials,APD,6876.15366,0.02132555879
+buy_and_hold,Materials,SHW,13718.87355,0.04254742677
+buy_and_hold,Real Estate,AMT,5918.240486,0.01835470696
+buy_and_hold,Real Estate,PLD,12160.80023,0.03771525087
+buy_and_hold,Utilities,DUK,5315.43579,0.01648518111
+buy_and_hold,Utilities,NEE,12152.0873,0.03768822876
+quarterly,Communication Services,DIS,5175.569033,0.01431365187
+quarterly,Communication Services,GOOGL,32530.73695,0.08996762307
+quarterly,Consumer Discretionary,AMZN,23072.10959,0.06380866385
+quarterly,Consumer Discretionary,HD,12472.70973,0.03449476258
+quarterly,Consumer Staples,KO,10855.741,0.03002284319
+quarterly,Consumer Staples,PG,7890.019604,0.02182078785
+quarterly,Energy,CVX,14716.79049,0.04070103488
+quarterly,Energy,XOM,18149.88962,0.05019567894
+quarterly,Financials,BAC,20386.87501,0.05638232817
+quarterly,Financials,JPM,25856.01035,0.07150787258
+quarterly,Health Care,JNJ,12647.84941,0.03497913221
+quarterly,Health Care,UNH,9714.873714,0.02686763899
+quarterly,Industrials,CAT,32078.65031,0.08871732369
+quarterly,Industrials,HON,9273.54024,0.02564707876
+quarterly,Information Technology,AAPL,30617.67623,0.08467682606
+quarterly,Information Technology,MSFT,25457.53971,0.07040585462
+quarterly,Materials,APD,7843.374833,0.02169178619
+quarterly,Materials,SHW,15195.99818,0.04202634076
+quarterly,Real Estate,AMT,6750.680774,0.01866981078
+quarterly,Real Estate,PLD,15352.25033,0.04245847468
+quarterly,Utilities,DUK,11151.77471,0.03084155963
+quarterly,Utilities,NEE,14392.05008,0.03980292665

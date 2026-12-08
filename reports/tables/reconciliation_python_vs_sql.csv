@@ -1,0 +1,22 @@
+check,metric,rows_compared,rows_missing_one_side,max_abs_diff,max_rel_diff,passed
+daily returns,ret_total,60312,0,9.539e-10,7.936e-05,True
+daily returns,ret_price,60312,0,7.203e-08,5.496e-04,True
+stock risk metrics,trading_days,24,0,0.000e+00,0.000e+00,True
+stock risk metrics,total_return,24,0,4.219e-09,1.074e-09,True
+stock risk metrics,annualized_return,24,0,5.973e-11,1.111e-09,True
+stock risk metrics,avg_daily_return,24,0,5.512e-13,5.505e-10,True
+stock risk metrics,daily_volatility,24,0,1.720e-11,1.009e-09,True
+stock risk metrics,annualized_volatility,24,0,2.436e-10,9.004e-10,True
+stock risk metrics,sharpe_ratio,24,0,3.892e-10,6.752e-10,True
+stock risk metrics,max_drawdown,24,0,5.743e-10,2.416e-09,True
+stock risk metrics,beta_vs_spy,24,0,1.058e-09,1.758e-09,True
+stock risk metrics,var_95_1d,24,0,3.570e-10,1.360e-08,True
+monthly returns,monthly_return,2880,0,9.218e-10,1.003e+00,True
+sector daily returns,ret_total,27643,0,7.351e-10,4.256e-04,True
+sector daily returns,n_stocks,27643,0,0.000e+00,0.000e+00,True
+volume z-scores (60d),volume_z_60d,60336,0,1.067e-08,4.310e-09,True
+moving averages,sma_20,60336,0,5.000e-07,4.997e-10,True
+moving averages,sma_50,60336,0,5.000e-07,4.950e-10,True
+moving averages,sma_200,60336,0,5.000e-07,4.972e-10,True
+moving averages,rolling_252d_return,60336,0,4.995e-10,4.969e-10,True
+portfolio daily returns,daily_return,5028,0,9.568e-10,3.007e-04,True

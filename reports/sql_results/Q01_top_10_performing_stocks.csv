@@ -1,0 +1,11 @@
+symbol,sector,total_return,return_rank
+AAPL,Information Technology,10.4452,1
+CAT,Industrials,9.7652,2
+MSFT,Information Technology,9.0789,3
+GOOGL,Communication Services,7.3052,4
+AMZN,Consumer Discretionary,6.2472,5
+JPM,Financials,5.5936,6
+SHW,Materials,3.1888,7
+BAC,Financials,3.1678,8
+PLD,Real Estate,3.0592,9
+NEE,Utilities,3.0049,10

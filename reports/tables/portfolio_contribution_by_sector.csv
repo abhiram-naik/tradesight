@@ -1,0 +1,23 @@
+portfolio,sector,pnl,pnl_share_of_total
+buy_and_hold,Information Technology,80677.12721,0.2502103508
+buy_and_hold,Industrials,42867.31007,0.1329477766
+buy_and_hold,Consumer Discretionary,37626.5919,0.1166943232
+buy_and_hold,Communication Services,33773.22169,0.1047435616
+buy_and_hold,Financials,33458.24008,0.1037666843
+buy_and_hold,Materials,20595.02721,0.06387298556
+buy_and_hold,Real Estate,18079.04072,0.05606995783
+buy_and_hold,Utilities,17467.52309,0.05417340987
+buy_and_hold,Health Care,17075.27917,0.05295691281
+buy_and_hold,Energy,10466.92011,0.03246188656
+buy_and_hold,Consumer Staples,10350.92793,0.03210215087
+quarterly,Information Technology,56075.21594,0.1550826807
+quarterly,Financials,46242.88535,0.1278902007
+quarterly,Industrials,41352.19055,0.1143644025
+quarterly,Communication Services,37706.30599,0.1042812749
+quarterly,Consumer Discretionary,35544.81932,0.09830342643
+quarterly,Energy,32866.6801,0.09089671381
+quarterly,Utilities,25543.82479,0.07064448628
+quarterly,Materials,23039.37301,0.06371812695
+quarterly,Health Care,22362.72313,0.06184677119
+quarterly,Real Estate,22102.93111,0.06112828546
+quarterly,Consumer Staples,18745.7606,0.05184363104

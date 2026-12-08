@@ -1,0 +1,441 @@
+sector,year_quarter,quarter_return,rank_in_quarter
+Utilities,2016-Q1,0.148870,1
+Materials,2016-Q1,0.123558,2
+Industrials,2016-Q1,0.122047,3
+Health Care,2016-Q1,0.099602,4
+Energy,2016-Q1,0.089972,5
+Consumer Staples,2016-Q1,0.081464,6
+Real Estate,2016-Q1,0.063078,7
+Information Technology,2016-Q1,0.029099,8
+Communication Services,2016-Q1,-0.013359,9
+Consumer Discretionary,2016-Q1,-0.018716,10
+Financials,2016-Q1,-0.122143,11
+Energy,2016-Q2,0.120996,1
+Real Estate,2016-Q2,0.120829,2
+Health Care,2016-Q2,0.115157,3
+Utilities,2016-Q2,0.092335,4
+Consumer Discretionary,2016-Q2,0.079047,5
+Industrials,2016-Q2,0.022648,6
+Financials,2016-Q2,0.020831,7
+Materials,2016-Q2,0.014198,8
+Consumer Staples,2016-Q2,0.010947,9
+Communication Services,2016-Q2,-0.045557,10
+Information Technology,2016-Q2,-0.090477,11
+Information Technology,2016-Q3,0.162758,1
+Financials,2016-Q3,0.131828,2
+Industrials,2016-Q3,0.092680,3
+Consumer Discretionary,2016-Q3,0.089239,4
+Real Estate,2016-Q3,0.051119,5
+Communication Services,2016-Q3,0.045996,6
+Consumer Staples,2016-Q3,0.003192,7
+Materials,2016-Q3,0.001400,8
+Health Care,2016-Q3,-0.011482,9
+Energy,2016-Q3,-0.034563,10
+Utilities,2016-Q3,-0.056270,11
+Financials,2016-Q4,0.361000,1
+Energy,2016-Q4,0.098699,2
+Health Care,2016-Q4,0.064661,3
+Information Technology,2016-Q4,0.058437,4
+Communication Services,2016-Q4,0.056935,5
+Industrials,2016-Q4,0.030828,6
+Materials,2016-Q4,0.012174,7
+Utilities,2016-Q4,-0.016893,8
+Consumer Discretionary,2016-Q4,-0.028719,9
+Real Estate,2016-Q4,-0.032973,10
+Consumer Staples,2016-Q4,-0.033807,11
+Information Technology,2017-Q1,0.153792,1
+Consumer Discretionary,2017-Q1,0.142523,2
+Communication Services,2017-Q1,0.079637,3
+Utilities,2017-Q1,0.075872,4
+Real Estate,2017-Q1,0.068946,5
+Health Care,2017-Q1,0.058824,6
+Consumer Staples,2017-Q1,0.055259,7
+Materials,2017-Q1,0.048539,8
+Financials,2017-Q1,0.047327,9
+Industrials,2017-Q1,0.046631,10
+Energy,2017-Q1,-0.080514,11
+Industrials,2017-Q2,0.121279,1
+Real Estate,2017-Q2,0.119905,2
+Health Care,2017-Q2,0.102610,3
+Materials,2017-Q2,0.099378,4
+Consumer Discretionary,2017-Q2,0.072326,5
+Utilities,2017-Q2,0.064193,6
+Financials,2017-Q2,0.039391,7
+Information Technology,2017-Q2,0.030023,8
+Consumer Staples,2017-Q2,0.020788,9
+Communication Services,2017-Q2,0.015250,10
+Energy,2017-Q2,-0.012181,11
+Industrials,2017-Q3,0.118815,1
+Information Technology,2017-Q3,0.081268,2
+Energy,2017-Q3,0.080374,3
+Real Estate,2017-Q3,0.064548,4
+Financials,2017-Q3,0.050566,5
+Materials,2017-Q3,0.040700,6
+Consumer Discretionary,2017-Q3,0.034180,7
+Utilities,2017-Q3,0.033548,8
+Consumer Staples,2017-Q3,0.031859,9
+Health Care,2017-Q3,0.024509,10
+Communication Services,2017-Q3,-0.008954,11
+Consumer Discretionary,2017-Q4,0.194155,1
+Industrials,2017-Q4,0.176622,2
+Financials,2017-Q4,0.148104,3
+Information Technology,2017-Q4,0.128999,4
+Materials,2017-Q4,0.123463,5
+Health Care,2017-Q4,0.106145,6
+Communication Services,2017-Q4,0.093022,7
+Energy,2017-Q4,0.052818,8
+Utilities,2017-Q4,0.042267,9
+Real Estate,2017-Q4,0.037812,10
+Consumer Staples,2017-Q4,0.023044,11
+Consumer Discretionary,2018-Q1,0.084776,1
+Information Technology,2018-Q1,0.034202,2
+Financials,2018-Q1,0.026963,3
+Real Estate,2018-Q1,0.002249,4
+Utilities,2018-Q1,-0.008647,5
+Materials,2018-Q1,-0.031942,6
+Communication Services,2018-Q1,-0.039513,7
+Health Care,2018-Q1,-0.050420,8
+Industrials,2018-Q1,-0.055314,9
+Consumer Staples,2018-Q1,-0.088303,10
+Energy,2018-Q1,-0.088554,11
+Consumer Discretionary,2018-Q2,0.138893,1
+Energy,2018-Q2,0.120244,2
+Information Technology,2018-Q2,0.097877,3
+Communication Services,2018-Q2,0.067904,4
+Health Care,2018-Q2,0.048798,5
+Utilities,2018-Q2,0.031576,6
+Real Estate,2018-Q2,0.027588,7
+Materials,2018-Q2,0.014624,8
+Consumer Staples,2018-Q2,0.006789,9
+Industrials,2018-Q2,-0.036094,10
+Financials,2018-Q2,-0.051759,11
+Information Technology,2018-Q3,0.195301,1
+Industrials,2018-Q3,0.147304,2
+Consumer Discretionary,2018-Q3,0.123340,3
+Health Care,2018-Q3,0.118332,4
+Materials,2018-Q3,0.100044,5
+Communication Services,2018-Q3,0.097925,6
+Financials,2018-Q3,0.069420,7
+Consumer Staples,2018-Q3,0.069384,8
+Real Estate,2018-Q3,0.027175,9
+Utilities,2018-Q3,0.017017,10
+Energy,2018-Q3,0.007660,11
+Consumer Staples,2018-Q4,0.074031,1
+Utilities,2018-Q4,0.067046,2
+Real Estate,2018-Q4,-0.021327,3
+Health Care,2018-Q4,-0.057913,4
+Materials,2018-Q4,-0.084244,5
+Communication Services,2018-Q4,-0.093440,6
+Financials,2018-Q4,-0.143653,7
+Energy,2018-Q4,-0.146315,8
+Industrials,2018-Q4,-0.162019,9
+Consumer Discretionary,2018-Q4,-0.204907,10
+Information Technology,2018-Q4,-0.207457,11
+Real Estate,2019-Q1,0.240815,1
+Information Technology,2019-Q1,0.189215,2
+Energy,2019-Q1,0.171126,3
+Consumer Discretionary,2019-Q1,0.157726,4
+Materials,2019-Q1,0.149360,5
+Industrials,2019-Q1,0.141448,6
+Utilities,2019-Q1,0.086526,7
+Financials,2019-Q1,0.085627,8
+Communication Services,2019-Q1,0.069713,9
+Consumer Staples,2019-Q1,0.068829,10
+Health Care,2019-Q1,0.044225,11
+Materials,2019-Q2,0.128457,1
+Information Technology,2019-Q2,0.093884,2
+Financials,2019-Q2,0.084785,3
+Real Estate,2019-Q2,0.084131,4
+Communication Services,2019-Q2,0.079560,5
+Consumer Discretionary,2019-Q2,0.079250,6
+Consumer Staples,2019-Q2,0.078761,7
+Industrials,2019-Q2,0.057996,8
+Utilities,2019-Q2,0.028301,9
+Health Care,2019-Q2,-0.000113,10
+Energy,2019-Q2,-0.010099,11
+Utilities,2019-Q3,0.121019,1
+Consumer Staples,2019-Q3,0.110218,2
+Materials,2019-Q3,0.089845,3
+Information Technology,2019-Q3,0.089033,4
+Real Estate,2019-Q3,0.079848,5
+Financials,2019-Q3,0.036465,6
+Communication Services,2019-Q3,0.031022,7
+Consumer Discretionary,2019-Q3,0.015700,8
+Industrials,2019-Q3,-0.044725,9
+Energy,2019-Q3,-0.051819,10
+Health Care,2019-Q3,-0.082567,11
+Health Care,2019-Q4,0.244278,1
+Information Technology,2019-Q4,0.224591,2
+Financials,2019-Q4,0.204169,3
+Industrials,2019-Q4,0.114302,4
+Communication Services,2019-Q4,0.108670,5
+Materials,2019-Q4,0.065681,6
+Real Estate,2019-Q4,0.049295,7
+Consumer Staples,2019-Q4,0.018093,8
+Energy,2019-Q4,0.013540,9
+Consumer Discretionary,2019-Q4,0.005488,10
+Utilities,2019-Q4,0.003095,11
+Consumer Discretionary,2020-Q1,-0.037538,1
+Utilities,2020-Q1,-0.053122,2
+Information Technology,2020-Q1,-0.065319,3
+Real Estate,2020-Q1,-0.067748,4
+Health Care,2020-Q1,-0.114027,5
+Consumer Staples,2020-Q1,-0.151753,6
+Materials,2020-Q1,-0.171258,7
+Industrials,2020-Q1,-0.220060,8
+Communication Services,2020-Q1,-0.235006,9
+Financials,2020-Q1,-0.370983,10
+Energy,2020-Q1,-0.415531,11
+Consumer Discretionary,2020-Q2,0.389020,1
+Information Technology,2020-Q2,0.365387,2
+Materials,2020-Q2,0.240874,3
+Energy,2020-Q2,0.227105,4
+Communication Services,2020-Q2,0.192085,5
+Real Estate,2020-Q2,0.187282,6
+Health Care,2020-Q2,0.136174,7
+Industrials,2020-Q2,0.096850,8
+Financials,2020-Q2,0.091599,9
+Consumer Staples,2020-Q2,0.058708,10
+Utilities,2020-Q2,0.002968,11
+Materials,2020-Q3,0.225813,1
+Industrials,2020-Q3,0.167731,2
+Information Technology,2020-Q3,0.152053,3
+Utilities,2020-Q3,0.144340,4
+Consumer Staples,2020-Q3,0.142735,5
+Consumer Discretionary,2020-Q3,0.132808,6
+Communication Services,2020-Q3,0.075850,7
+Health Care,2020-Q3,0.064473,8
+Financials,2020-Q3,0.027992,9
+Real Estate,2020-Q3,0.010688,10
+Energy,2020-Q3,-0.198924,11
+Communication Services,2020-Q4,0.329503,1
+Financials,2020-Q4,0.299576,2
+Industrials,2020-Q4,0.264625,3
+Energy,2020-Q4,0.210964,4
+Information Technology,2020-Q4,0.105336,5
+Health Care,2020-Q4,0.098697,6
+Utilities,2020-Q4,0.081127,7
+Consumer Staples,2020-Q4,0.063623,8
+Consumer Discretionary,2020-Q4,0.000167,9
+Materials,2020-Q4,-0.008850,10
+Real Estate,2020-Q4,-0.034186,11
+Energy,2021-Q1,0.317813,1
+Financials,2021-Q1,0.244649,2
+Industrials,2021-Q1,0.148075,3
+Communication Services,2021-Q1,0.100447,4
+Real Estate,2021-Q1,0.068702,5
+Health Care,2021-Q1,0.059703,6
+Consumer Discretionary,2021-Q1,0.050979,7
+Utilities,2021-Q1,0.027190,8
+Materials,2021-Q1,0.024171,9
+Information Technology,2021-Q1,-0.008631,10
+Consumer Staples,2021-Q1,-0.024928,11
+Real Estate,2021-Q2,0.138134,1
+Information Technology,2021-Q2,0.137974,2
+Consumer Discretionary,2021-Q2,0.082707,3
+Energy,2021-Q2,0.077320,4
+Materials,2021-Q2,0.068978,5
+Communication Services,2021-Q2,0.063763,6
+Financials,2021-Q2,0.049329,7
+Health Care,2021-Q2,0.044519,8
+Consumer Staples,2021-Q2,0.018833,9
+Utilities,2021-Q2,0.003667,10
+Industrials,2021-Q2,-0.020642,11
+Financials,2021-Q3,0.046893,1
+Information Technology,2021-Q3,0.039452,2
+Utilities,2021-Q3,0.036765,3
+Communication Services,2021-Q3,0.028215,4
+Real Estate,2021-Q3,0.020565,5
+Consumer Staples,2021-Q3,0.009675,6
+Consumer Discretionary,2021-Q3,-0.003588,7
+Health Care,2021-Q3,-0.016498,8
+Energy,2021-Q3,-0.035828,9
+Materials,2021-Q3,-0.039079,10
+Industrials,2021-Q3,-0.070477,11
+Materials,2021-Q4,0.228711,1
+Information Technology,2021-Q4,0.227218,2
+Real Estate,2021-Q4,0.223228,3
+Health Care,2021-Q4,0.173988,4
+Consumer Staples,2021-Q4,0.157648,5
+Utilities,2021-Q4,0.139556,6
+Consumer Discretionary,2021-Q4,0.137676,7
+Energy,2021-Q4,0.111203,8
+Industrials,2021-Q4,0.035116,9
+Financials,2021-Q4,0.012762,10
+Communication Services,2021-Q4,-0.000972,11
+Energy,2022-Q1,0.385486,1
+Health Care,2022-Q1,0.032129,2
+Industrials,2022-Q1,0.011239,3
+Consumer Staples,2022-Q1,-0.003910,4
+Utilities,2022-Q1,-0.006123,5
+Information Technology,2022-Q1,-0.047665,6
+Communication Services,2022-Q1,-0.074817,7
+Real Estate,2022-Q1,-0.088795,8
+Financials,2022-Q1,-0.101213,9
+Consumer Discretionary,2022-Q1,-0.151633,10
+Materials,2022-Q1,-0.232039,11
+Health Care,2022-Q2,0.010906,1
+Consumer Staples,2022-Q2,-0.015884,2
+Energy,2022-Q2,-0.030158,3
+Utilities,2022-Q2,-0.053975,4
+Materials,2022-Q2,-0.062999,5
+Real Estate,2022-Q2,-0.128266,6
+Industrials,2022-Q2,-0.147058,7
+Information Technology,2022-Q2,-0.189871,8
+Financials,2022-Q2,-0.204484,9
+Consumer Discretionary,2022-Q2,-0.220162,10
+Communication Services,2022-Q2,-0.264247,11
+Consumer Discretionary,2022-Q3,0.041618,1
+Energy,2022-Q3,0.015922,2
+Information Technology,2022-Q3,-0.039525,3
+Health Care,2022-Q3,-0.042866,4
+Financials,2022-Q3,-0.043565,5
+Materials,2022-Q3,-0.051459,6
+Industrials,2022-Q3,-0.053536,7
+Utilities,2022-Q3,-0.055260,8
+Communication Services,2022-Q3,-0.061199,9
+Consumer Staples,2022-Q3,-0.108703,10
+Real Estate,2022-Q3,-0.144671,11
+Industrials,2022-Q4,0.378197,1
+Energy,2022-Q4,0.266802,2
+Materials,2022-Q4,0.247014,3
+Financials,2022-Q4,0.195969,4
+Consumer Staples,2022-Q4,0.176219,5
+Utilities,2022-Q4,0.095680,6
+Health Care,2022-Q4,0.071668,7
+Real Estate,2022-Q4,0.059476,8
+Information Technology,2022-Q4,-0.012341,9
+Consumer Discretionary,2022-Q4,-0.070586,10
+Communication Services,2022-Q4,-0.072732,11
+Information Technology,2023-Q1,0.240171,1
+Communication Services,2023-Q1,0.168079,2
+Consumer Discretionary,2023-Q1,0.078900,3
+Real Estate,2023-Q1,0.038726,4
+Consumer Staples,2023-Q1,-0.014640,5
+Energy,2023-Q1,-0.040750,6
+Materials,2023-Q1,-0.052203,7
+Utilities,2023-Q1,-0.061347,8
+Industrials,2023-Q1,-0.070584,9
+Financials,2023-Q1,-0.076581,10
+Health Care,2023-Q1,-0.109427,11
+Information Technology,2023-Q2,0.182579,1
+Consumer Discretionary,2023-Q2,0.161339,2
+Materials,2023-Q2,0.116091,3
+Industrials,2023-Q2,0.088054,4
+Financials,2023-Q2,0.067548,5
+Health Care,2023-Q2,0.050178,6
+Communication Services,2023-Q2,0.019183,7
+Consumer Staples,2023-Q2,0.002598,8
+Energy,2023-Q2,-0.019462,9
+Real Estate,2023-Q2,-0.021641,10
+Utilities,2023-Q2,-0.045183,11
+Energy,2023-Q3,0.094041,1
+Industrials,2023-Q3,0.001540,2
+Health Care,2023-Q3,0.001351,3
+Communication Services,2023-Q3,-0.000730,4
+Financials,2023-Q3,-0.016334,5
+Consumer Discretionary,2023-Q3,-0.020006,6
+Materials,2023-Q3,-0.041658,7
+Consumer Staples,2023-Q3,-0.047611,8
+Information Technology,2023-Q3,-0.092215,9
+Real Estate,2023-Q3,-0.114445,10
+Utilities,2023-Q3,-0.119492,11
+Real Estate,2023-Q4,0.266836,1
+Financials,2023-Q4,0.212022,2
+Consumer Discretionary,2023-Q4,0.178061,3
+Information Technology,2023-Q4,0.160172,4
+Industrials,2023-Q4,0.117726,5
+Communication Services,2023-Q4,0.096362,6
+Materials,2023-Q4,0.096017,7
+Utilities,2023-Q4,0.093084,8
+Consumer Staples,2023-Q4,0.036564,9
+Health Care,2023-Q4,0.031985,10
+Energy,2023-Q4,-0.123538,11
+Communication Services,2024-Q1,0.215721,1
+Financials,2024-Q1,0.159849,2
+Consumer Discretionary,2024-Q1,0.152286,3
+Energy,2024-Q1,0.120615,4
+Industrials,2024-Q1,0.108637,5
+Consumer Staples,2024-Q1,0.080278,6
+Utilities,2024-Q1,0.035664,7
+Materials,2024-Q1,0.001685,8
+Information Technology,2024-Q1,0.001292,9
+Health Care,2024-Q1,-0.019087,10
+Real Estate,2024-Q1,-0.049847,11
+Information Technology,2024-Q2,0.146599,1
+Utilities,2024-Q2,0.082088,2
+Financials,2024-Q2,0.036482,3
+Consumer Staples,2024-Q2,0.036070,4
+Energy,2024-Q2,0.000532,5
+Communication Services,2024-Q2,-0.005145,6
+Consumer Discretionary,2024-Q2,-0.013419,7
+Health Care,2024-Q2,-0.015811,8
+Industrials,2024-Q2,-0.020983,9
+Materials,2024-Q2,-0.040224,10
+Real Estate,2024-Q2,-0.065014,11
+Materials,2024-Q3,0.223622,1
+Utilities,2024-Q3,0.182866,2
+Real Estate,2024-Q3,0.166696,3
+Health Care,2024-Q3,0.136045,4
+Consumer Staples,2024-Q3,0.096977,5
+Industrials,2024-Q3,0.074213,6
+Consumer Discretionary,2024-Q3,0.072385,7
+Information Technology,2024-Q3,0.034858,8
+Financials,2024-Q3,0.027188,9
+Energy,2024-Q3,-0.010789,10
+Communication Services,2024-Q3,-0.055691,11
+Communication Services,2024-Q4,0.158063,1
+Financials,2024-Q4,0.129222,2
+Consumer Discretionary,2024-Q4,0.070161,3
+Information Technology,2024-Q4,0.028722,4
+Industrials,2024-Q4,0.013787,5
+Energy,2024-Q4,-0.040391,6
+Materials,2024-Q4,-0.062152,7
+Consumer Staples,2024-Q4,-0.077352,8
+Utilities,2024-Q4,-0.101637,9
+Health Care,2024-Q4,-0.112241,10
+Real Estate,2024-Q4,-0.175529,11
+Energy,2025-Q1,0.141982,1
+Real Estate,2025-Q1,0.128364,2
+Health Care,2025-Q1,0.100288,3
+Consumer Staples,2025-Q1,0.089696,4
+Utilities,2025-Q1,0.068965,5
+Materials,2025-Q1,0.027924,6
+Financials,2025-Q1,-0.007708,7
+Industrials,2025-Q1,-0.069966,8
+Consumer Discretionary,2025-Q1,-0.091248,9
+Information Technology,2025-Q1,-0.107482,10
+Communication Services,2025-Q1,-0.145937,11
+Communication Services,2025-Q2,0.207445,1
+Financials,2025-Q2,0.165958,2
+Industrials,2025-Q2,0.145330,3
+Information Technology,2025-Q2,0.112310,4
+Consumer Discretionary,2025-Q2,0.081443,5
+Real Estate,2025-Q2,-0.003630,6
+Utilities,2025-Q2,-0.015467,7
+Materials,2025-Q2,-0.024753,8
+Consumer Staples,2025-Q2,-0.031925,9
+Energy,2025-Q2,-0.109341,10
+Health Care,2025-Q2,-0.238661,11
+Health Care,2025-Q3,0.175356,1
+Information Technology,2025-Q3,0.141436,2
+Communication Services,2025-Q3,0.132830,3
+Financials,2025-Q3,0.095322,4
+Utilities,2025-Q3,0.078543,5
+Energy,2025-Q3,0.076481,6
+Industrials,2025-Q3,0.060710,7
+Consumer Discretionary,2025-Q3,0.058596,8
+Materials,2025-Q3,-0.006820,9
+Real Estate,2025-Q3,-0.015397,10
+Consumer Staples,2025-Q3,-0.041709,11
+Communication Services,2025-Q4,0.140177,1
+Industrials,2025-Q4,0.096646,2
+Financials,2025-Q4,0.050018,3
+Health Care,2025-Q4,0.042087,4
+Energy,2025-Q4,0.034165,5
+Real Estate,2025-Q4,0.019651,6
+Utilities,2025-Q4,0.012814,7
+Information Technology,2025-Q4,0.001537,8
+Consumer Staples,2025-Q4,-0.000511,9
+Consumer Discretionary,2025-Q4,-0.048163,10
+Materials,2025-Q4,-0.072341,11

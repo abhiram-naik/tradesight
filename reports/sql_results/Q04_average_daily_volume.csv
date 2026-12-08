@@ -1,0 +1,23 @@
+symbol,sector,avg_daily_shares,avg_daily_dollar_volume_musd,liquidity_rank
+AAPL,Information Technology,101776615,9531.9,1
+AMZN,Consumer Discretionary,73010578,8027.0,2
+MSFT,Information Technology,27505737,5970.1,3
+GOOGL,Communication Services,34458431,3357.0,4
+BAC,Financials,59857245,1739.0,5
+JPM,Financials,13294943,1706.5,6
+UNH,Health Care,4317911,1455.5,7
+XOM,Energy,17663816,1427.4,8
+DIS,Communication Services,10482845,1214.7,9
+JNJ,Health Care,7778590,1160.2,10
+CVX,Energy,8504549,1069.4,11
+HD,Consumer Discretionary,4234245,1059.2,12
+PG,Consumer Staples,8070858,978.4,13
+KO,Consumer Staples,14339956,783.6,14
+CAT,Industrials,3825782,691.4,15
+HON,Industrials,3190508,546.6,16
+NEE,Utilities,8945995,540.9,17
+AMT,Real Estate,2122198,402.1,18
+SHW,Materials,1764201,362.4,19
+PLD,Real Estate,3150723,305.1,20
+DUK,Utilities,3219031,301.5,21
+APD,Materials,1224804,274.3,22
