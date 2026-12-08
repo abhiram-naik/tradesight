@@ -1,0 +1,50 @@
+# TradeSight configuration. Every pipeline step reads this file, so the
+# universe, period and conventions are defined in exactly one place.
+
+[period]
+start = "2016-01-01"          # first calendar day requested (first trading day is 2016-01-04)
+end_exclusive = "2026-01-01"  # yfinance 'end' is exclusive -> last trading day 2025-12-31
+
+[source]
+yfinance_version = "1.8.0"
+constituents_url = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/f2a06582a608b31609e01458fb1e229dcfb803f0/data/constituents.csv"
+constituents_commit = "f2a06582a608b31609e01458fb1e229dcfb803f0"
+risk_free_series = "DTB3"     # FRED: 3-Month Treasury Bill Secondary Market Rate, discount basis, % p.a.
+risk_free_url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2015-12-01&coed=2025-12-31"
+
+# Two large, long-listed companies per GICS sector (11 sectors, 22 stocks).
+# Chosen in 2026 with hindsight -> survivorship bias, documented in METHODOLOGY.md.
+[universe]
+stocks = [
+  "AAPL", "MSFT",   # Information Technology
+  "GOOGL", "DIS",   # Communication Services
+  "AMZN", "HD",     # Consumer Discretionary
+  "PG", "KO",       # Consumer Staples
+  "JNJ", "UNH",     # Health Care
+  "JPM", "BAC",     # Financials
+  "CAT", "HON",     # Industrials
+  "XOM", "CVX",     # Energy
+  "NEE", "DUK",     # Utilities
+  "PLD", "AMT",     # Real Estate
+  "APD", "SHW",     # Materials
+]
+
+[[benchmarks]]
+symbol = "SPY"
+name = "SPDR S&P 500 ETF Trust (total return via Adj Close)"
+kind = "total_return"
+
+[[benchmarks]]
+symbol = "^GSPC"
+name = "S&P 500 Index (price only, no dividends)"
+kind = "price_return"
+
+[conventions]
+trading_days_per_year = 252
+var_confidence = 0.95
+primary_benchmark = "SPY"
+
+[portfolio]
+initial_cash = 100000.0
+commission_per_trade = 0.0     # USD per trade; set >0 to test fee impact
+rebalance = "quarterly"        # first trading day of Jan/Apr/Jul/Oct

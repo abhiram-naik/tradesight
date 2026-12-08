@@ -1,0 +1,540 @@
+page,visual,filter_context,entity,metric,displayed_in_power_bi
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,total_return,300.3%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,annualized_return,14.92%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,annualized_volatility,18.01%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,sharpe_ratio,0.744
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,max_drawdown,-33.7%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=SPY,SPY,days,2513
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,total_return,240.1%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,annualized_return,13.06%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,annualized_volatility,18.13%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,sharpe_ratio,0.650
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,max_drawdown,-33.9%
+Market Overview,KPI cards,2016-01-04..2025-12-31; benchmark=^GSPC,^GSPC,days,2513
+Market Overview,Benchmark by year,year=2016; benchmark=SPY,SPY,total_return,13.6%
+Market Overview,Benchmark by year,year=2016; benchmark=SPY,SPY,annualized_volatility,13.01%
+Market Overview,Benchmark by year,year=2016; benchmark=SPY,SPY,max_drawdown,-9.2%
+Market Overview,Benchmark by year,year=2016; benchmark=SPY,SPY,worst_day,-3.59%
+Market Overview,Benchmark by year,year=2017; benchmark=SPY,SPY,total_return,21.7%
+Market Overview,Benchmark by year,year=2017; benchmark=SPY,SPY,annualized_volatility,6.74%
+Market Overview,Benchmark by year,year=2017; benchmark=SPY,SPY,max_drawdown,-2.6%
+Market Overview,Benchmark by year,year=2017; benchmark=SPY,SPY,worst_day,-1.77%
+Market Overview,Benchmark by year,year=2018; benchmark=SPY,SPY,total_return,-4.6%
+Market Overview,Benchmark by year,year=2018; benchmark=SPY,SPY,annualized_volatility,17.04%
+Market Overview,Benchmark by year,year=2018; benchmark=SPY,SPY,max_drawdown,-19.3%
+Market Overview,Benchmark by year,year=2018; benchmark=SPY,SPY,worst_day,-4.18%
+Market Overview,Benchmark by year,year=2019; benchmark=SPY,SPY,total_return,31.2%
+Market Overview,Benchmark by year,year=2019; benchmark=SPY,SPY,annualized_volatility,12.51%
+Market Overview,Benchmark by year,year=2019; benchmark=SPY,SPY,max_drawdown,-6.6%
+Market Overview,Benchmark by year,year=2019; benchmark=SPY,SPY,worst_day,-3.01%
+Market Overview,Benchmark by year,year=2020; benchmark=SPY,SPY,total_return,18.3%
+Market Overview,Benchmark by year,year=2020; benchmark=SPY,SPY,annualized_volatility,33.40%
+Market Overview,Benchmark by year,year=2020; benchmark=SPY,SPY,max_drawdown,-33.7%
+Market Overview,Benchmark by year,year=2020; benchmark=SPY,SPY,worst_day,-10.94%
+Market Overview,Benchmark by year,year=2021; benchmark=SPY,SPY,total_return,28.7%
+Market Overview,Benchmark by year,year=2021; benchmark=SPY,SPY,annualized_volatility,12.99%
+Market Overview,Benchmark by year,year=2021; benchmark=SPY,SPY,max_drawdown,-5.1%
+Market Overview,Benchmark by year,year=2021; benchmark=SPY,SPY,worst_day,-2.44%
+Market Overview,Benchmark by year,year=2022; benchmark=SPY,SPY,total_return,-18.2%
+Market Overview,Benchmark by year,year=2022; benchmark=SPY,SPY,annualized_volatility,24.24%
+Market Overview,Benchmark by year,year=2022; benchmark=SPY,SPY,max_drawdown,-24.5%
+Market Overview,Benchmark by year,year=2022; benchmark=SPY,SPY,worst_day,-4.35%
+Market Overview,Benchmark by year,year=2023; benchmark=SPY,SPY,total_return,26.2%
+Market Overview,Benchmark by year,year=2023; benchmark=SPY,SPY,annualized_volatility,13.08%
+Market Overview,Benchmark by year,year=2023; benchmark=SPY,SPY,max_drawdown,-10.0%
+Market Overview,Benchmark by year,year=2023; benchmark=SPY,SPY,worst_day,-2.01%
+Market Overview,Benchmark by year,year=2024; benchmark=SPY,SPY,total_return,24.9%
+Market Overview,Benchmark by year,year=2024; benchmark=SPY,SPY,annualized_volatility,12.57%
+Market Overview,Benchmark by year,year=2024; benchmark=SPY,SPY,max_drawdown,-8.4%
+Market Overview,Benchmark by year,year=2024; benchmark=SPY,SPY,worst_day,-2.98%
+Market Overview,Benchmark by year,year=2025; benchmark=SPY,SPY,total_return,17.7%
+Market Overview,Benchmark by year,year=2025; benchmark=SPY,SPY,annualized_volatility,19.49%
+Market Overview,Benchmark by year,year=2025; benchmark=SPY,SPY,max_drawdown,-18.8%
+Market Overview,Benchmark by year,year=2025; benchmark=SPY,SPY,worst_day,-5.85%
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),total_return,370.1%
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),annualized_return,16.79%
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),annualized_volatility,17.03%
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),sharpe_ratio,0.871
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),beta,0.890
+Stock Performance,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),excess_vs_benchmark,+69.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,total_return,1044.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,annualized_return,27.69%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,annualized_volatility,29.05%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,sharpe_ratio,0.913
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,beta,1.217
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AAPL,excess_vs_benchmark,+744.3%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,total_return,976.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,annualized_return,26.91%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,annualized_volatility,30.38%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,sharpe_ratio,0.867
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,beta,1.085
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CAT,excess_vs_benchmark,+676.3%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,total_return,907.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,annualized_return,26.07%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,annualized_volatility,26.76%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,sharpe_ratio,0.920
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,beta,1.184
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,MSFT,excess_vs_benchmark,+607.6%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,total_return,730.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,annualized_return,23.65%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,annualized_volatility,28.83%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,sharpe_ratio,0.807
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,beta,1.154
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,excess_vs_benchmark,+430.3%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,total_return,624.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,annualized_return,21.97%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,annualized_volatility,32.80%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,sharpe_ratio,0.704
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,beta,1.187
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMZN,excess_vs_benchmark,+324.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,total_return,559.4%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,annualized_return,20.82%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,annualized_volatility,27.58%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,sharpe_ratio,0.746
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,beta,1.090
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JPM,excess_vs_benchmark,+259.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,total_return,318.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,annualized_return,15.45%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,annualized_volatility,26.36%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,sharpe_ratio,0.596
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,beta,0.895
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,SHW,excess_vs_benchmark,+18.6%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,total_return,316.8%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,annualized_return,15.39%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,annualized_volatility,31.20%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,sharpe_ratio,0.546
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,beta,1.210
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,BAC,excess_vs_benchmark,+16.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,total_return,305.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,annualized_return,15.08%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,annualized_volatility,27.05%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,sharpe_ratio,0.576
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,beta,0.971
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PLD,excess_vs_benchmark,+5.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,total_return,300.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,annualized_return,14.93%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,annualized_volatility,25.18%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,sharpe_ratio,0.594
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,beta,0.638
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,NEE,excess_vs_benchmark,+0.2%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,total_return,233.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,annualized_return,12.83%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,annualized_volatility,24.63%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,sharpe_ratio,0.528
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,beta,0.948
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HD,excess_vs_benchmark,-67.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,total_return,232.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,annualized_return,12.81%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,annualized_volatility,29.05%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,sharpe_ratio,0.489
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,beta,0.774
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,UNH,excess_vs_benchmark,-67.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,total_return,171.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,annualized_return,10.54%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,annualized_volatility,18.36%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,sharpe_ratio,0.522
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,beta,0.466
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,JNJ,excess_vs_benchmark,-128.6%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,total_return,163.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,annualized_return,10.19%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,annualized_volatility,29.31%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,sharpe_ratio,0.406
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,beta,0.947
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,CVX,excess_vs_benchmark,-137.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,total_return,162.1%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,annualized_return,10.14%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,annualized_volatility,25.79%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,sharpe_ratio,0.422
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,beta,0.893
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,APD,excess_vs_benchmark,-138.2%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,total_return,160.6%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,annualized_return,10.08%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,annualized_volatility,23.22%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,sharpe_ratio,0.438
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,beta,0.935
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,HON,excess_vs_benchmark,-139.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,total_return,148.4%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,annualized_return,9.55%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,annualized_volatility,20.41%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,sharpe_ratio,0.444
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,beta,0.471
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DUK,excess_vs_benchmark,-151.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,total_return,140.8%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,annualized_return,9.21%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,annualized_volatility,27.86%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,sharpe_ratio,0.379
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,beta,0.811
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,XOM,excess_vs_benchmark,-159.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,total_return,140.7%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,annualized_return,9.21%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,annualized_volatility,18.74%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,sharpe_ratio,0.450
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,beta,0.492
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,PG,excess_vs_benchmark,-159.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,total_return,132.0%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,annualized_return,8.80%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,annualized_volatility,25.91%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,sharpe_ratio,0.373
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,beta,0.684
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,AMT,excess_vs_benchmark,-168.3%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,total_return,125.8%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,annualized_return,8.51%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,annualized_volatility,18.06%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,sharpe_ratio,0.425
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,beta,0.527
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,KO,excess_vs_benchmark,-174.5%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,total_return,19.9%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,annualized_return,1.83%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,annualized_volatility,28.50%
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,sharpe_ratio,0.131
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,beta,1.007
+Stock Performance,Stock scorecard,2016-01-04..2025-12-31; benchmark=SPY,DIS,excess_vs_benchmark,-280.4%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,end_value,"$461,583"
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,total_return,361.6%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,annualized_return,16.58%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,sharpe_ratio,0.874
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,max_drawdown,-33.5%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,excess_vs_benchmark,+61.3%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=quarterly; benchmark=SPY,quarterly,dividends,"$55,635"
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,end_value,"$422,437"
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,total_return,322.4%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,annualized_return,15.54%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,sharpe_ratio,0.840
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,max_drawdown,-30.6%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,excess_vs_benchmark,+82.3%
+Portfolio Analytics,KPI cards,2016-01-04..2025-12-31; portfolio=buy_and_hold; benchmark=^GSPC,buy_and_hold,dividends,"$40,541"
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Communication Services,weight_at_end,10.1%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Industrials,weight_at_end,9.6%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Financials,weight_at_end,9.3%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Energy,weight_at_end,9.1%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Health Care,weight_at_end,9.0%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Real Estate,weight_at_end,8.8%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Information Technology,weight_at_end,8.8%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Consumer Staples,weight_at_end,8.8%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Utilities,weight_at_end,8.8%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Consumer Discretionary,weight_at_end,8.4%
+Portfolio Analytics,Allocation by sector at end,2016-01-04..2025-12-31; portfolio=quarterly,Materials,weight_at_end,8.2%
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,GOOGL,profit_contribution,"$32,531"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,CAT,profit_contribution,"$32,079"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,AAPL,profit_contribution,"$30,618"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,JPM,profit_contribution,"$25,856"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,MSFT,profit_contribution,"$25,458"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,AMZN,profit_contribution,"$23,072"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,BAC,profit_contribution,"$20,387"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,XOM,profit_contribution,"$18,150"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,PLD,profit_contribution,"$15,352"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,SHW,profit_contribution,"$15,196"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,CVX,profit_contribution,"$14,717"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,NEE,profit_contribution,"$14,392"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,JNJ,profit_contribution,"$12,648"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,HD,profit_contribution,"$12,473"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,DUK,profit_contribution,"$11,152"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,KO,profit_contribution,"$10,856"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,UNH,profit_contribution,"$9,715"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,HON,profit_contribution,"$9,274"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,PG,profit_contribution,"$7,890"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,APD,profit_contribution,"$7,843"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,AMT,profit_contribution,"$6,751"
+Portfolio Analytics,Profit contribution by stock,2016-01-04..2025-12-31; portfolio=quarterly,DIS,profit_contribution,"$5,176"
+Portfolio Analytics,Portfolio return by year and quarter,year=2016; quarter=1; portfolio=quarterly,quarterly,total_return,5.2%
+Portfolio Analytics,Portfolio return by year and quarter,year=2016; quarter=2; portfolio=quarterly,quarterly,total_return,4.2%
+Portfolio Analytics,Portfolio return by year and quarter,year=2016; quarter=3; portfolio=quarterly,quarterly,total_return,4.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2016; quarter=4; portfolio=quarterly,quarterly,total_return,5.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2017; quarter=1; portfolio=quarterly,quarterly,total_return,6.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2017; quarter=2; portfolio=quarterly,quarterly,total_return,6.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2017; quarter=3; portfolio=quarterly,quarterly,total_return,4.9%
+Portfolio Analytics,Portfolio return by year and quarter,year=2017; quarter=4; portfolio=quarterly,quarterly,total_return,10.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2018; quarter=1; portfolio=quarterly,quarterly,total_return,-1.9%
+Portfolio Analytics,Portfolio return by year and quarter,year=2018; quarter=2; portfolio=quarterly,quarterly,total_return,4.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2018; quarter=3; portfolio=quarterly,quarterly,total_return,8.7%
+Portfolio Analytics,Portfolio return by year and quarter,year=2018; quarter=4; portfolio=quarterly,quarterly,total_return,-8.8%
+Portfolio Analytics,Portfolio return by year and quarter,year=2019; quarter=1; portfolio=quarterly,quarterly,total_return,12.5%
+Portfolio Analytics,Portfolio return by year and quarter,year=2019; quarter=2; portfolio=quarterly,quarterly,total_return,6.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2019; quarter=3; portfolio=quarterly,quarterly,total_return,3.6%
+Portfolio Analytics,Portfolio return by year and quarter,year=2019; quarter=4; portfolio=quarterly,quarterly,total_return,9.5%
+Portfolio Analytics,Portfolio return by year and quarter,year=2020; quarter=1; portfolio=quarterly,quarterly,total_return,-17.3%
+Portfolio Analytics,Portfolio return by year and quarter,year=2020; quarter=2; portfolio=quarterly,quarterly,total_return,17.7%
+Portfolio Analytics,Portfolio return by year and quarter,year=2020; quarter=3; portfolio=quarterly,quarterly,total_return,8.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2020; quarter=4; portfolio=quarterly,quarterly,total_return,12.7%
+Portfolio Analytics,Portfolio return by year and quarter,year=2021; quarter=1; portfolio=quarterly,quarterly,total_return,9.0%
+Portfolio Analytics,Portfolio return by year and quarter,year=2021; quarter=2; portfolio=quarterly,quarterly,total_return,6.0%
+Portfolio Analytics,Portfolio return by year and quarter,year=2021; quarter=3; portfolio=quarterly,quarterly,total_return,0.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2021; quarter=4; portfolio=quarterly,quarterly,total_return,13.2%
+Portfolio Analytics,Portfolio return by year and quarter,year=2022; quarter=1; portfolio=quarterly,quarterly,total_return,-2.8%
+Portfolio Analytics,Portfolio return by year and quarter,year=2022; quarter=2; portfolio=quarterly,quarterly,total_return,-11.7%
+Portfolio Analytics,Portfolio return by year and quarter,year=2022; quarter=3; portfolio=quarterly,quarterly,total_return,-5.0%
+Portfolio Analytics,Portfolio return by year and quarter,year=2022; quarter=4; portfolio=quarterly,quarterly,total_return,12.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2023; quarter=1; portfolio=quarterly,quarterly,total_return,0.8%
+Portfolio Analytics,Portfolio return by year and quarter,year=2023; quarter=2; portfolio=quarterly,quarterly,total_return,5.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2023; quarter=3; portfolio=quarterly,quarterly,total_return,-3.2%
+Portfolio Analytics,Portfolio return by year and quarter,year=2023; quarter=4; portfolio=quarterly,quarterly,total_return,10.5%
+Portfolio Analytics,Portfolio return by year and quarter,year=2024; quarter=1; portfolio=quarterly,quarterly,total_return,7.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2024; quarter=2; portfolio=quarterly,quarterly,total_return,1.4%
+Portfolio Analytics,Portfolio return by year and quarter,year=2024; quarter=3; portfolio=quarterly,quarterly,total_return,8.7%
+Portfolio Analytics,Portfolio return by year and quarter,year=2024; quarter=4; portfolio=quarterly,quarterly,total_return,-1.5%
+Portfolio Analytics,Portfolio return by year and quarter,year=2025; quarter=1; portfolio=quarterly,quarterly,total_return,1.1%
+Portfolio Analytics,Portfolio return by year and quarter,year=2025; quarter=2; portfolio=quarterly,quarterly,total_return,2.5%
+Portfolio Analytics,Portfolio return by year and quarter,year=2025; quarter=3; portfolio=quarterly,quarterly,total_return,6.9%
+Portfolio Analytics,Portfolio return by year and quarter,year=2025; quarter=4; portfolio=quarterly,quarterly,total_return,2.6%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),var_95,1.50%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),cvar_95,2.54%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),annualized_volatility,17.03%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),max_drawdown,-34.2%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),worst_day,-11.88%
+Risk Analytics,KPI cards,2016-01-04..2025-12-31; all 22 stocks; benchmark=SPY,EW basket (22 stocks),beta,0.890
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,var_95,3.12%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,cvar_95,4.70%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,annualized_volatility,32.80%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,beta,1.187
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,worst_day,-14.05%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMZN,max_drawdown_static,-56.1%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,var_95,2.86%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,cvar_95,4.45%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,annualized_volatility,31.20%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,beta,1.210
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,worst_day,-15.40%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,BAC,max_drawdown_static,-48.9%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,var_95,2.85%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,cvar_95,4.35%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,annualized_volatility,30.38%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,beta,1.085
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,worst_day,-14.28%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CAT,max_drawdown_static,-43.4%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,var_95,2.76%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,cvar_95,4.21%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,annualized_volatility,28.83%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,beta,1.154
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,worst_day,-11.63%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,GOOGL,max_drawdown_static,-44.3%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,var_95,2.76%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,cvar_95,4.18%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,annualized_volatility,29.05%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,beta,1.217
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,worst_day,-12.86%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AAPL,max_drawdown_static,-38.5%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,var_95,2.63%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,cvar_95,3.81%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,annualized_volatility,26.76%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,beta,1.184
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,worst_day,-14.74%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,MSFT,max_drawdown_static,-37.1%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,var_95,2.60%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,cvar_95,4.15%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,annualized_volatility,29.31%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,beta,0.947
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,worst_day,-22.12%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,CVX,max_drawdown_static,-55.8%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,var_95,2.59%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,cvar_95,4.01%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,annualized_volatility,27.86%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,beta,0.811
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,worst_day,-12.22%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,XOM,max_drawdown_static,-61.3%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,var_95,2.55%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,cvar_95,4.09%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,annualized_volatility,28.50%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,beta,1.007
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,worst_day,-13.16%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,DIS,max_drawdown_static,-60.7%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,var_95,2.54%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,cvar_95,3.67%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,annualized_volatility,25.91%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,beta,0.684
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,worst_day,-15.16%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,AMT,max_drawdown_static,-45.3%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,var_95,2.53%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,cvar_95,4.00%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,annualized_volatility,27.05%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,beta,0.971
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,worst_day,-17.27%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,PLD,max_drawdown_static,-43.3%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,var_95,2.52%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,cvar_95,3.95%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,annualized_volatility,27.58%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,beta,1.090
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,worst_day,-14.96%
+Risk Analytics,Risk table,2016-01-04..2025-12-31; benchmark=SPY,JPM,max_drawdown_static,-43.6%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Information Technology,annualized_return,27.68%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Industrials,annualized_return,19.13%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Consumer Discretionary,annualized_return,18.82%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Financials,annualized_return,18.39%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Materials,annualized_return,13.74%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Communication Services,annualized_return,13.57%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Health Care,annualized_return,12.79%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Utilities,annualized_return,12.70%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Real Estate,annualized_return,12.66%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Energy,annualized_return,10.08%
+Sector Intelligence,Annualised return by sector,2016-01-04..2025-12-31,Consumer Staples,annualized_return,9.21%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Financials,annualized_volatility,28.54%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Energy,annualized_volatility,27.36%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Information Technology,annualized_volatility,25.56%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Consumer Discretionary,annualized_volatility,24.21%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Communication Services,annualized_volatility,24.08%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Industrials,annualized_volatility,23.96%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Real Estate,annualized_volatility,23.81%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Materials,annualized_volatility,22.56%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Utilities,annualized_volatility,20.95%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Health Care,annualized_volatility,19.96%
+Sector Intelligence,Annualised volatility by sector,2016-01-04..2025-12-31,Consumer Staples,annualized_volatility,16.56%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Information Technology,sharpe_ratio,1.001
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Information Technology,beta,1.201
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Information Technology,max_drawdown,-32.0%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Information Technology,var_95,2.51%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Industrials,sharpe_ratio,0.762
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Industrials,beta,1.010
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Industrials,max_drawdown,-40.2%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Industrials,var_95,2.28%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Discretionary,sharpe_ratio,0.746
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Discretionary,beta,1.068
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Discretionary,max_drawdown,-40.8%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Discretionary,var_95,2.35%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Financials,sharpe_ratio,0.659
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Financials,beta,1.150
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Financials,max_drawdown,-46.3%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Financials,var_95,2.65%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Health Care,sharpe_ratio,0.596
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Health Care,beta,0.620
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Health Care,max_drawdown,-33.9%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Health Care,var_95,1.68%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Materials,sharpe_ratio,0.590
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Materials,beta,0.894
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Materials,max_drawdown,-32.8%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Materials,var_95,2.12%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Utilities,sharpe_ratio,0.574
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Utilities,beta,0.554
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Utilities,max_drawdown,-36.2%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Utilities,var_95,1.97%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Communication Services,sharpe_ratio,0.560
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Communication Services,beta,1.080
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Communication Services,max_drawdown,-47.0%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Communication Services,var_95,2.30%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Real Estate,sharpe_ratio,0.530
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Real Estate,beta,0.828
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Real Estate,max_drawdown,-39.4%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Real Estate,var_95,2.25%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Staples,sharpe_ratio,0.486
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Staples,beta,0.510
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Staples,max_drawdown,-30.2%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Consumer Staples,var_95,1.44%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Energy,sharpe_ratio,0.410
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Energy,beta,0.879
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Energy,max_drawdown,-57.5%
+Sector Intelligence,Sector scorecard,2016-01-04..2025-12-31; benchmark=SPY,Energy,var_95,2.56%
+Sector Intelligence,Sector return by calendar year,year=2016,Communication Services,total_return,4.1%
+Sector Intelligence,Sector return by calendar year,year=2017,Communication Services,total_return,18.7%
+Sector Intelligence,Sector return by calendar year,year=2018,Communication Services,total_return,2.1%
+Sector Intelligence,Sector return by calendar year,year=2019,Communication Services,total_return,32.0%
+Sector Intelligence,Sector return by calendar year,year=2020,Communication Services,total_return,30.4%
+Sector Intelligence,Sector return by calendar year,year=2021,Communication Services,total_return,20.2%
+Sector Intelligence,Sector return by calendar year,year=2022,Communication Services,total_return,-40.7%
+Sector Intelligence,Sector return by calendar year,year=2023,Communication Services,total_return,30.4%
+Sector Intelligence,Sector return by calendar year,year=2024,Communication Services,total_return,32.3%
+Sector Intelligence,Sector return by calendar year,year=2025,Communication Services,total_return,33.2%
+Sector Intelligence,Sector return by calendar year,year=2016,Consumer Discretionary,total_return,12.0%
+Sector Intelligence,Sector return by calendar year,year=2017,Consumer Discretionary,total_return,51.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Consumer Discretionary,total_return,10.3%
+Sector Intelligence,Sector return by calendar year,year=2019,Consumer Discretionary,total_return,27.6%
+Sector Intelligence,Sector return by calendar year,year=2020,Consumer Discretionary,total_return,51.5%
+Sector Intelligence,Sector return by calendar year,year=2021,Consumer Discretionary,total_return,29.0%
+Sector Intelligence,Sector return by calendar year,year=2022,Consumer Discretionary,total_return,-36.0%
+Sector Intelligence,Sector return by calendar year,year=2023,Consumer Discretionary,total_return,44.7%
+Sector Intelligence,Sector return by calendar year,year=2024,Consumer Discretionary,total_return,30.5%
+Sector Intelligence,Sector return by calendar year,year=2025,Consumer Discretionary,total_return,-1.0%
+Sector Intelligence,Sector return by calendar year,year=2016,Consumer Staples,total_return,6.0%
+Sector Intelligence,Sector return by calendar year,year=2017,Consumer Staples,total_return,13.7%
+Sector Intelligence,Sector return by calendar year,year=2018,Consumer Staples,total_return,5.4%
+Sector Intelligence,Sector return by calendar year,year=2019,Consumer Staples,total_return,30.3%
+Sector Intelligence,Sector return by calendar year,year=2020,Consumer Staples,total_return,9.2%
+Sector Intelligence,Sector return by calendar year,year=2021,Consumer Staples,total_return,16.1%
+Sector Intelligence,Sector return by calendar year,year=2022,Consumer Staples,total_return,2.8%
+Sector Intelligence,Sector return by calendar year,year=2023,Consumer Staples,total_return,-2.5%
+Sector Intelligence,Sector return by calendar year,year=2024,Consumer Staples,total_return,13.3%
+Sector Intelligence,Sector return by calendar year,year=2025,Consumer Staples,total_return,1.0%
+Sector Intelligence,Sector return by calendar year,year=2016,Energy,total_return,29.6%
+Sector Intelligence,Sector return by calendar year,year=2017,Energy,total_return,3.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Energy,total_return,-12.2%
+Sector Intelligence,Sector return by calendar year,year=2019,Energy,total_return,11.4%
+Sector Intelligence,Sector return by calendar year,year=2020,Energy,total_return,-30.4%
+Sector Intelligence,Sector return by calendar year,year=2021,Energy,total_return,52.1%
+Sector Intelligence,Sector return by calendar year,year=2022,Energy,total_return,72.9%
+Sector Intelligence,Sector return by calendar year,year=2023,Energy,total_return,-9.8%
+Sector Intelligence,Sector return by calendar year,year=2024,Energy,total_return,6.4%
+Sector Intelligence,Sector return by calendar year,year=2025,Energy,total_return,13.2%
+Sector Intelligence,Sector return by calendar year,year=2016,Financials,total_return,38.0%
+Sector Intelligence,Sector return by calendar year,year=2017,Financials,total_return,31.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Financials,total_return,-10.8%
+Sector Intelligence,Sector return by calendar year,year=2019,Financials,total_return,47.0%
+Sector Intelligence,Sector return by calendar year,year=2020,Financials,total_return,-8.3%
+Sector Intelligence,Sector return by calendar year,year=2021,Financials,total_return,38.5%
+Sector Intelligence,Sector return by calendar year,year=2022,Financials,total_return,-18.2%
+Sector Intelligence,Sector return by calendar year,year=2023,Financials,total_return,17.5%
+Sector Intelligence,Sector return by calendar year,year=2024,Financials,total_return,39.4%
+Sector Intelligence,Sector return by calendar year,year=2025,Financials,total_return,33.1%
+Sector Intelligence,Sector return by calendar year,year=2016,Health Care,total_return,29.1%
+Sector Intelligence,Sector return by calendar year,year=2017,Health Care,total_return,32.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Health Care,total_return,4.9%
+Sector Intelligence,Sector return by calendar year,year=2019,Health Care,total_return,19.2%
+Sector Intelligence,Sector return by calendar year,year=2020,Health Care,total_return,17.7%
+Sector Intelligence,Sector return by calendar year,year=2021,Health Care,total_return,27.8%
+Sector Intelligence,Sector return by calendar year,year=2022,Health Care,total_return,7.0%
+Sector Intelligence,Sector return by calendar year,year=2023,Health Care,total_return,-3.4%
+Sector Intelligence,Sector return by calendar year,year=2024,Health Care,total_return,-2.6%
+Sector Intelligence,Sector return by calendar year,year=2025,Health Care,total_return,2.6%
+Sector Intelligence,Sector return by calendar year,year=2016,Industrials,total_return,29.2%
+Sector Intelligence,Sector return by calendar year,year=2017,Industrials,total_return,54.5%
+Sector Intelligence,Sector return by calendar year,year=2018,Industrials,total_return,-12.5%
+Sector Intelligence,Sector return by calendar year,year=2019,Industrials,total_return,28.5%
+Sector Intelligence,Sector return by calendar year,year=2020,Industrials,total_return,26.3%
+Sector Intelligence,Sector return by calendar year,year=2021,Industrials,total_return,8.2%
+Sector Intelligence,Sector return by calendar year,year=2022,Industrials,total_return,12.5%
+Sector Intelligence,Sector return by calendar year,year=2023,Industrials,total_return,13.2%
+Sector Intelligence,Sector return by calendar year,year=2024,Industrials,total_return,18.2%
+Sector Intelligence,Sector return by calendar year,year=2025,Industrials,total_return,23.9%
+Sector Intelligence,Sector return by calendar year,year=2016,Information Technology,total_return,15.2%
+Sector Intelligence,Sector return by calendar year,year=2017,Information Technology,total_return,45.1%
+Sector Intelligence,Sector return by calendar year,year=2018,Information Technology,total_return,7.6%
+Sector Intelligence,Sector return by calendar year,year=2019,Information Technology,total_return,73.5%
+Sector Intelligence,Sector return by calendar year,year=2020,Information Technology,total_return,62.5%
+Sector Intelligence,Sector return by calendar year,year=2021,Information Technology,total_return,43.9%
+Sector Intelligence,Sector return by calendar year,year=2022,Information Technology,total_return,-26.8%
+Sector Intelligence,Sector return by calendar year,year=2023,Information Technology,total_return,54.5%
+Sector Intelligence,Sector return by calendar year,year=2024,Information Technology,total_return,22.2%
+Sector Intelligence,Sector return by calendar year,year=2025,Information Technology,total_return,13.5%
+Sector Intelligence,Sector return by calendar year,year=2016,Materials,total_return,15.5%
+Sector Intelligence,Sector return by calendar year,year=2017,Materials,total_return,34.8%
+Sector Intelligence,Sector return by calendar year,year=2018,Materials,total_return,-1.1%
+Sector Intelligence,Sector return by calendar year,year=2019,Materials,total_return,50.6%
+Sector Intelligence,Sector return by calendar year,year=2020,Materials,total_return,24.9%
+Sector Intelligence,Sector return by calendar year,year=2021,Materials,total_return,29.3%
+Sector Intelligence,Sector return by calendar year,year=2022,Materials,total_return,-14.9%
+Sector Intelligence,Sector return by calendar year,year=2023,Materials,total_return,11.1%
+Sector Intelligence,Sector return by calendar year,year=2024,Materials,total_return,10.3%
+Sector Intelligence,Sector return by calendar year,year=2025,Materials,total_return,-7.6%
+Sector Intelligence,Sector return by calendar year,year=2016,Real Estate,total_return,21.1%
+Sector Intelligence,Sector return by calendar year,year=2017,Real Estate,total_return,32.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Real Estate,total_return,3.5%
+Sector Intelligence,Sector return by calendar year,year=2019,Real Estate,total_return,52.4%
+Sector Intelligence,Sector return by calendar year,year=2020,Real Estate,total_return,8.0%
+Sector Intelligence,Sector return by calendar year,year=2021,Real Estate,total_return,51.8%
+Sector Intelligence,Sector return by calendar year,year=2022,Real Estate,total_return,-28.0%
+Sector Intelligence,Sector return by calendar year,year=2023,Real Estate,total_return,14.0%
+Sector Intelligence,Sector return by calendar year,year=2024,Real Estate,total_return,-14.5%
+Sector Intelligence,Sector return by calendar year,year=2025,Real Estate,total_return,12.9%
+Sector Intelligence,Sector return by calendar year,year=2016,Utilities,total_return,16.4%
+Sector Intelligence,Sector return by calendar year,year=2017,Utilities,total_return,23.3%
+Sector Intelligence,Sector return by calendar year,year=2018,Utilities,total_return,11.0%
+Sector Intelligence,Sector return by calendar year,year=2019,Utilities,total_return,25.6%
+Sector Intelligence,Sector return by calendar year,year=2020,Utilities,total_return,17.5%
+Sector Intelligence,Sector return by calendar year,year=2021,Utilities,total_return,21.8%
+Sector Intelligence,Sector return by calendar year,year=2022,Utilities,total_return,-2.7%
+Sector Intelligence,Sector return by calendar year,year=2023,Utilities,total_return,-13.7%
+Sector Intelligence,Sector return by calendar year,year=2024,Utilities,total_return,19.1%
+Sector Intelligence,Sector return by calendar year,year=2025,Utilities,total_return,15.0%
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,AAPL|MSFT,correlation,0.68
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,AAPL|GOOGL,correlation,0.61
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,AAPL|AMZN,correlation,0.57
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,CVX|XOM,correlation,0.83
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,BAC|JPM,correlation,0.88
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,DUK|NEE,correlation,0.69
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,AAPL|AMT,correlation,0.34
+Sector Intelligence,Correlation matrix,2016-2025 daily returns,GOOGL|MSFT,correlation,0.70
